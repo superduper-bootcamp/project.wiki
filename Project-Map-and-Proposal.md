@@ -35,7 +35,7 @@ Use cases:
 
 
 ## ROUGH BREAKDOWN OF TASKS
-* frontend (Dheepa and Singhe)
+* mobile-responsive frontend (Dheepa and Singhe)
 * backend (Shaun and Andrew)
 
 ***
