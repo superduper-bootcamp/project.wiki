@@ -21,8 +21,7 @@ Use cases:
                                (2) weather
                                (3) population
                                (4) current time/time zone
-                               (5) local current news
-                               (6) etc.....
+                               (5) selected TripExpert info elements
 - the User could then have the option to email the one-pager to themselves by email as a PDF
 
 ## SKETCH OF FINAL PRODUCT
