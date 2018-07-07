@@ -3,10 +3,7 @@
 - deployment website = "www.mydestinationnow.com"
 
 ## TEAM MEMBERS for Team "SUPER DUPER"
-- Dheepa
-- Shaun
-- Singhe
-- Andrew
+Dheepa, Shaun, Singhe, Andrew
 
 ## PROJECT DESCRIPTION
 When people are on the road, or looking to find out something about a particular destination,
@@ -42,7 +39,8 @@ Use cases:
 * frontend (Dheepa and Singhe)
 * backend (Shaun and Andrew)
 
-================================================================================
+***
+
 ## PSEUDOCODE for Minimum Viable Product (MVP)
 
 + User enters city (input validation field), and country (drop-down list of all countries)
