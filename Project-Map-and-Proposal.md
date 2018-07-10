@@ -26,6 +26,7 @@ The MOTIVATION for the project is to educate people, save people time, and autom
 1.  Wikipedia API (summary information)
 1.  TripAdvisor API (popular destinations, restaurants, etc.)
 1.  Google API (to email the info back to the user - if desired)
+1.  CNN/NYTimes APIs
 1.  Bootstrap
 1.  jQuery libraries to access the complex GeoNames and Wikipedia APIs
 1.  library to convert HTML into PDF "one-pagers" that can be sent by email back to user
