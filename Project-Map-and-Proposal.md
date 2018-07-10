@@ -11,7 +11,7 @@ they often look to Google, Wikipedia, TripAdvisor and many other disparate place
 
 The problem(s) that we are attempting to solve is really one of a "human" nature.  We live in an age of "information overload".  In other words, we are trying to help people identify with their chosen destination of interest in as few clicks as possible. 
 
-The CONCEPT is to rapidly consolidate essential information about the destingation for the user.
+The CONCEPT is to rapidly consolidate essential information about the destingation for the user.  Return only the information that they want to see.
 The MOTIVATION for the project is to educate people, save people time, and automate their searching.
 
 ## TARGET AUDIENCE / USE CASES
@@ -42,7 +42,7 @@ The MOTIVATION for the project is to educate people, save people time, and autom
 + User enters city (input validation field), and country (drop-down list of all countries)
 + User then presses a SUBMIT button to begin search
 + Program returns possible locations from a call to GeoNames db via AJAX
-+ User selects city and preferences for info required
++ User selects city and preferences for info required (e.g. if they want to see Wikipedia summary information, they can check that as an option, if they have seen it already, then they can leave the option unchecked).
 + The information is then presented on a new HTML page (for desktop); and maybe by categories on mobile
 + The page would return information fields from GeoNames (e.g. weather) and Wikipedia (e.g. summary)
 + Firebase db and "lists" could include country flags, TripAdvisor info
