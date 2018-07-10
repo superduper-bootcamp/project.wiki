@@ -7,11 +7,18 @@ Dheepa, Shaun, Singhe, Andrew
 
 ## PROJECT DESCRIPTION
 When people are travelling, or looking to find out something about a particular destination,
-they often look to Google, Wikipedia, TripAdvisor and many other places to search the info.  
-Use cases: 
+they often look to Google, Wikipedia, TripAdvisor and many other disparate places to search the info.  
+
+The problem(s) that we are attempting to solve is really one of a "human" nature.  In other words, we are trying to help people identify with their chosen destination of interest in as few clicks as possible. 
+
+The CONCEPT is to rapidly consolidate essential information about the destingation for the user.
+The MOTIVATION for the project is to educate people, save people time, and automate their searching.
+
+## TARGET AUDIENCE / USE CASES
+
 1. Travellers looking for quick info, top things to do, places to eat
-1. Sales folks looking to connect with their customers quickly
-1. People looking to just learn more about a particular city/region
+1. Business folks looking to connect with their customers quickly
+1. Individuals looking to just learn more about a particular city/region (e.g. caves in Thailand, the 
 
 - the concept is to rapidly consolidate essential information about the destination for the user 
 - motivation for the project is to save people time and automate their searching
