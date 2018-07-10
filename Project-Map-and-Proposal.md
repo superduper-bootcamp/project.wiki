@@ -9,7 +9,7 @@ Dheepa, Shaun, Singhe, Andrew
 When people are travelling, or looking to find out something about a particular destination,
 they often look to Google, Wikipedia, TripAdvisor and many other disparate places to search the info.  
 
-The problem(s) that we are attempting to solve is really one of a "human" nature.  In other words, we are trying to help people identify with their chosen destination of interest in as few clicks as possible. 
+The problem(s) that we are attempting to solve is really one of a "human" nature.  We live in an age of "information overload".  In other words, we are trying to help people identify with their chosen destination of interest in as few clicks as possible. 
 
 The CONCEPT is to rapidly consolidate essential information about the destingation for the user.
 The MOTIVATION for the project is to educate people, save people time, and automate their searching.
@@ -18,34 +18,24 @@ The MOTIVATION for the project is to educate people, save people time, and autom
 
 1. Travellers looking for quick info, top things to do, places to eat
 1. Business folks looking to connect with their customers quickly
-1. Individuals looking to just learn more about a particular city/region (e.g. caves in Thailand, the 
+1. Individuals looking to just learn more about a particular city/region (e.g. caves in Thailand, the typhoon in Japan)
 
-- the concept is to rapidly consolidate essential information about the destination for the user 
-- motivation for the project is to save people time and automate their searching
-- the type of information fed back to the user will be based on preferences checked off at time of city selection
-- information could include:   (1) Wikipedia summary
-                               (2) weather
-                               (3) population
-                               (4) current time/time zone
-                               (5) selected TripExpert/TripAdvisor info elements
-- the user could then have the option to email the info to themselves by email as a PDF
+## TECHNOLOGIES USED 
+
+1.  GeoNames API (geographical names and country data)
+1.  Wikipedia API (summary information)
+1.  TripAdvisor API (popular destinations, restaurants, etc.)
+1.  Google API (to email the info back to the user - if desired)
+1.  Bootstrap
+1.  jQuery libraries to access the complex GeoNames and Wikipedia APIs
+1.  library to convert HTML into PDF "one-pagers" that can be sent by email back to user
 
 ## SKETCH OF FINAL PRODUCT
 - to follow
 
-## APIs TO BE USED
-* GeoNames (for cities and countries info)
-* Wikipedia (for summary/overview of city/region selected)
-* TripExpert API (for more travel-oriented info for selected cities) ?
-* TripAdvsior API ?
-* Google API (to email PDF one-pager back to user)
-
-
 ## ROUGH BREAKDOWN OF TASKS
 * mobile-responsive frontend (Dheepa and Singhe)
 * backend (Shaun and Andrew)
-
-***
 
 ## PSEUDOCODE for Minimum Viable Product (MVP)
 
@@ -53,7 +43,18 @@ The MOTIVATION for the project is to educate people, save people time, and autom
 + User then presses a SUBMIT button to begin search
 + Program returns possible locations from a call to GeoNames db via AJAX
 + User selects city and preferences for info required
-+ The information is then presented on a new HTML page (for desktop); and maybe categories on mobile
++ The information is then presented on a new HTML page (for desktop); and maybe by categories on mobile
 + The page would return information fields from GeoNames (e.g. weather) and Wikipedia (e.g. summary)
-+ Firebase db and "lists" could include country flags, TripExpert info
++ Firebase db and "lists" could include country flags, TripAdvisor info
 + User then presses button to email information in PDF format to themselves
+
+## KEY INFORMATION TO BE SERVED UP...
+1.  At minimum - Wikipedia summary page
+1.  Time
+1.  Weather
+1.  Hotels/accommodations
+1.  Restaurants/Food
+1.  Top attractions/places to visit
+
+## FUTURE IMPROVEMENTS
+1.  Ability to select multiple locations at the same time
