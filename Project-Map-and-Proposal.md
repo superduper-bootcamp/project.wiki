@@ -55,7 +55,8 @@ The MOTIVATION for the project is to educate people, save people time, and autom
 1.  Hotels/accommodations
 1.  Restaurants/Food
 1.  Top attractions/places to visit
+1.  Local news
 
 ## FUTURE IMPROVEMENTS
 1.  Ability to select multiple locations at the same time
-1.  Local news
+
