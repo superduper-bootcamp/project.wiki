@@ -58,3 +58,4 @@ The MOTIVATION for the project is to educate people, save people time, and autom
 
 ## FUTURE IMPROVEMENTS
 1.  Ability to select multiple locations at the same time
+1.  Local news
